@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/">
+  <channel>
+    <title>Paravexia Launcher Patch-Notes</title>
+    <link>https://github.com</link>
+    <description>Notas de atualização e novidades do Paravexia SMP</description>
+    <language>pt-br</language>
+
+    <!-- Esse bloco <item> representa uma notícia. Você pode duplicá-lo para adicionar mais notícias -->
+    <item>
+      <title>Bem-vindos ao Paravexia Launcher!</title>
+      <link>https://x.com/ParavexiaSMP</link>
+      <pubDate>Thu, 25 Jun 2026 12:00:00 -0300</pubDate>
+      <dc:creator>Staff Paravexia</dc:creator>
+      <slash:comments>0</slash:comments>
+      <description>O nosso launcher oficial já está ativo.</description>
+      <content:encoded><![CDATA[
+        <p>Olá jogadores!</p>
+        <p>É com grande prazer que anunciamos o lançamento oficial do nosso próprio launcher. A partir de agora, todas as atualizações de mods, configurações e novidades estarão centralizadas aqui.</p>
+        <p>Desejamos a todos um excelente jogo!</p>
+      ]]></content:encoded>
+    </item>
+
+  </channel>
+</rss>
